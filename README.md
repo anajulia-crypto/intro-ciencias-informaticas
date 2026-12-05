@@ -13,3 +13,7 @@ La transformación digital en Cuba será una realidad en la medida en que los in
 
 **Anexo sobre ciberseguridad y ética:**
 Es vital que las soluciones desplegadas en el país cuenten con cifrado de datos y auditorías constantes. La soberanía tecnológica no solo se trata de usar servidores nacionales, sino de garantizar que los datos de los ciudadanos estén protegidos contra ataques y que los algoritmos no reproduzcan desigualdades sociales.
+
+
+
+*Nota final: Este repositorio demuestra el uso de Git y GitHub como herramienta de trabajo colaborativo, cumpliendo con los objetivos de la asignatura Introducción a las Ciencias Informáticas.*
